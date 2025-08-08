@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrimeProperties</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">PrimeProperties</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#listings" class="nav-link">Listings</a></li>
+        <li><a href="#agents" class="nav-link">Agents</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><button id="loginBtn" class="btn-nav">Login</button></li>
+        <li><button id="signupBtn" class="btn-nav btn-primary">Sign Up</button></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+  </nav>
+
+  <!-- Home / Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <h1>Find Your Dream Luxury Property</h1>
+      <p>Exclusive Listings in Prime Locations</p>
+      <form id="searchForm" class="search-form" aria-label="Property Search Form">
+        <input type="text" placeholder="Location, Neighborhood, City" aria-label="Search Location" />
+        <select aria-label="Property Type">
+          <option value="">Property Type</option>
+          <option>Apartment</option>
+          <option>House</option>
+          <option>Villa</option>
+          <option>Commercial</option>
+        </select>
+        <select aria-label="Price Range">
+          <option value="">Price Range</option>
+          <option>Under $500k</option>
+          <option>$500k - $1M</option>
+          <option>$1M - $3M</option>
+          <option>Over $3M</option>
+        </select>
+        <button type="submit" class="btn-primary">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2>About LuxEstate</h2>
+      <p>
+        LuxEstate is your premier luxury real estate platform, offering exclusive listings with
+        personalized service and trusted agents. We help you find properties that suit your lifestyle.
+      </p>
+    </div>
+  </section>
+
+  <!-- Listings Section -->
+  <section id="listings" class="section listings-section">
+    <div class="container">
+      <h2>Featured Listings</h2>
+      <div class="listings-grid">
+        <article class="property-card">
+          <img src="./modern house.jpg" alt="Luxury Villa" />
+          <div class="property-info">
+            <h3>Modern Luxury Villa</h3>
+            <p>5 Bed | 4 Bath | $2,500,000</p>
+            <p>Greenwood, California</p>
+          </div>
+        </article>
+        <article class="property-card">
+          <img src="./luxury villa.jpg.jpg" alt="Downtown Apartment" />
+          <div class="property-info">
+            <h3>Downtown Apartment</h3>
+            <p>3 Bed | 2 Bath | $850,000</p>
+            <p>New York, NY</p>
+          </div>
+        </article>
+        <article class="property-card">
+          <img src="./downtown2.jpg" alt="Beachfront Home" />
+          <div class="property-info">
+            <h3>Beachfront Home</h3>
+            <p>4 Bed | 3 Bath | $1,950,000</p>
+            <p>Miami, Florida</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agents Section -->
+  <section id="agents" class="section agents-section">
+    <div class="container">
+      <h2>Meet Our Agents</h2>
+      <div class="agents-grid">
+        <div class="agent-card">
+          <img src="./ceo.jpg" alt="Agent John Doe" />
+          <h3>John Doe</h3>
+          <p>Senior Agent</p>
+          <p>john@example.com</p>
+        </div>
+        <div class="agent-card">
+          <img src="./agent.jpg" alt="Agent Jane Smith" />
+          <h3>Jane Smith</h3>
+          <p>Property Specialist</p>
+          <p>jane@example.com</p>
+        </div>
+        <div class="agent-card">
+          <img src="./client.jpg" alt="Agent Mike Johnson" />
+          <h3>Mike Johnson</h3>
+          <p>Commercial Expert</p>
+          <p>mike@example.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm" class="contact-form" aria-label="Contact Form">
+        <input type="text" placeholder="Your Name" aria-label="Name" required />
+        <input type="email" placeholder="Your Email" aria-label="Email" required />
+        <textarea placeholder="Your Message" aria-label="Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div>© 2025 LuxEstate. All Rights Reserved.</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#listings">Listings</a>
+        <a href="#agents">Agents</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="loginTitle">
+    <div class="modal-content">
+      <button class="close-btn" id="closeLogin">&times;</button>
+      <h2 id="loginTitle">Login</h2>
+      <form id="loginForm" aria-label="Login Form">
+        <input type="email" id="loginEmail" placeholder="Email" required />
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="signupTitle">
+    <div class="modal-content">
+      <button class="close-btn" id="closeSignup">&times;</button>
+      <h2 id="signupTitle">Sign Up</h2>
+      <form id="signupForm" aria-label="Signup Form">
+        <input type="text" id="signupName" placeholder="Full Name" required />
+        <input type="email" id="signupEmail" placeholder="Email" required />
+        <input type="password" id="signupPassword" placeholder="Password" required />
+        <input
+          type="password"
+          id="signupConfirmPassword"
+          placeholder="Confirm Password"
+          required
+        />
+        <button type="submit" class="btn-primary">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
